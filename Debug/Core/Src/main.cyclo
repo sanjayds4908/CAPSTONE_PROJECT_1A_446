@@ -1,0 +1,16 @@
+../Core/Src/main.c:91:5:main	11
+../Core/Src/main.c:234:6:SystemClock_Config	3
+../Core/Src/main.c:282:13:MX_ADC1_Init	3
+../Core/Src/main.c:334:13:MX_TIM3_Init	6
+../Core/Src/main.c:393:13:MX_USART2_UART_Init	2
+../Core/Src/main.c:426:13:MX_GPIO_Init	1
+../Core/Src/main.c:477:5:__io_putchar	1
+../Core/Src/main.c:483:6:delay_us	2
+../Core/Src/main.c:489:10:Read_ADC	1
+../Core/Src/main.c:505:6:Set_Servo_Angle	1
+../Core/Src/main.c:511:10:Compute_Auto_Angle	1
+../Core/Src/main.c:517:10:Read_Ultrasonic	3
+../Core/Src/main.c:536:6:Check_Button_LongPress	4
+../Core/Src/main.c:556:9:DHT11_Read_Data	9
+../Core/Src/main.c:597:6:Update_LED	2
+../Core/Src/main.c:610:6:Error_Handler	1
